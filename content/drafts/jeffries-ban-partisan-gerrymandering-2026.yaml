@@ -1,0 +1,44 @@
+format: openpromises/1
+id: jeffries-ban-partisan-gerrymandering-2026
+headline:
+  en: "Prohibit partisan and mid-decade redistricting"
+actor_id: hakeem-jeffries
+made_on: "2026-11-25"
+venue: interview
+venue_label:
+  en: "Meidas Touch (transcript published by the House Democratic Leader's office)"
+area: elections
+status: promised
+status_note:
+  en: "The Constitution lets Congress make or alter the rules for elections to the House (Article I, section 4). The words name two things to prohibit: drawing districts for a party's advantage, and redrawing them between censuses (\"mid-decade\"). In the same answer Jeffries says Democrats are \"not going to unilaterally disarm\" if Republicans go on redrawing districts mid-decade. The words name no bill."
+responsible:
+  actor_id: us-congress
+  note:
+    en: "The words commit House Democrats in the 120th Congress, which meets on 3 January 2027, with the House majority the elections of 3 November 2026 gave them. A law needs both chambers and the President's signature, or two-thirds of each chamber to override a veto."
+origin: llm_intake
+sources:
+  - title: "Speaker-designate Jeffries on Meidas Touch, 25 November 2026 (transcript, Office of the Democratic Leader)"
+    url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
+  - title: "Constitution of the United States, Article I, section 4 (Constitution Annotated, Library of Congress)"
+    url: https://constitution.congress.gov/constitution/article-1/
+versions:
+  - version: 1
+    text: "Well, certainly, within the first year, we want to move legislation that prohibits partisan gerrymandering and also prohibits mid-decade gerrymandering."
+    recorded_on: "2026-11-29"
+    source_url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
+    quote_checked_on: null
+    source_text:
+      file: jeffries-2026-11-25-meidas-touch.txt
+      span: [1163, 1315]
+    parameters:
+      who:
+        en: "The drawing of congressional districts: for a party's advantage and between censuses, both prohibited by law"
+      when:
+        en: "\"Within the first year\" of the 120th Congress, which meets on 3 January 2027"
+      deadline: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: "On Meidas Touch, Jeffries says House Democrats want to move, within the first year of the new Congress, legislation that prohibits partisan and mid-decade redistricting"
+reviews: []
