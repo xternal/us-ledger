@@ -1,0 +1,46 @@
+format: openpromises/1
+id: jeffries-ban-congress-stock-trading-2026
+headline:
+  en: "Ban Members of Congress from trading stocks"
+actor_id: hakeem-jeffries
+made_on: "2026-11-22"
+venue: interview
+venue_label:
+  en: "CBS, Face the Nation (transcript published by the House Democratic Leader's office)"
+area: other
+status: promised
+status_note:
+  en: "H.R. 7008, the Stop Insider Trading Act, which bars Members of Congress, their spouses and dependent children from buying covered investments, passed the House by 232 to 198 on 22 July 2026; on 30 September 2026 the Senate voted 53 to 47 to proceed to it, short of the 60 needed to do so. A bill that is not law when the 119th Congress ends on 3 January 2027 has to be introduced again. The words do not say whether the ban would cover selling as well as buying, or spouses and children."
+responsible:
+  actor_id: us-congress
+  note:
+    en: "The words commit House Democrats in the 120th Congress, which meets on 3 January 2027, with the House majority the elections of 3 November 2026 gave them. A law needs both chambers and the President's signature, or two-thirds of each chamber to override a veto."
+origin: llm_intake
+sources:
+  - title: "Speaker-designate Jeffries on CBS's Face the Nation, 22 November 2026 (transcript, Office of the Democratic Leader)"
+    url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-cbs-were-committed-bringing-about-type-dramatic
+  - title: "H.R. 7008, Stop Insider Trading Act, 119th Congress, as passed by the House"
+    url: https://www.govinfo.gov/content/pkg/BILLS-119hr7008eh/html/BILLS-119hr7008eh.htm
+  - title: "Bill status of H.R. 7008, 119th Congress"
+    url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7008.xml
+versions:
+  - version: 1
+    text: "And we should begin by dealing with our own House, which is why very early on in the new Congress, House Democrats are going to move to ban Members of Congress from trading stocks."
+    recorded_on: "2026-11-29"
+    source_url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-cbs-were-committed-bringing-about-type-dramatic
+    quote_checked_on: null
+    source_text:
+      file: jeffries-2026-11-22-cbs.txt
+      span: [812, 992]
+    parameters:
+      who:
+        en: "Members of Congress: barred from trading stocks"
+      when:
+        en: "\"Very early on in the new Congress\": the 120th Congress meets on 3 January 2027"
+      deadline: null
+events:
+  - date: "2026-11-22"
+    type: promised
+    text:
+      en: "On CBS's Face the Nation, Jeffries says House Democrats will move very early in the new Congress to ban Members of Congress from trading stocks"
+reviews: []

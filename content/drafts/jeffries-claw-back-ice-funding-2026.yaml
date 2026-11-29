@@ -1,0 +1,44 @@
+format: openpromises/1
+id: jeffries-claw-back-ice-funding-2026
+headline:
+  en: "Take back the 2025 law's immigration enforcement money"
+actor_id: hakeem-jeffries
+made_on: "2026-11-25"
+venue: interview
+venue_label:
+  en: "Meidas Touch (transcript published by the House Democratic Leader's office)"
+area: deportation
+status: promised
+status_note:
+  en: "Public Law 119-21 (4 July 2025) appropriates to U.S. Immigration and Customs Enforcement, to remain available until 30 September 2029, $45,000,000,000 for detention capacity (section 90003) and $29,850,000,000 for hiring, removals and other purposes (section 100052), $74.85 billion together. Money already appropriated is taken back by a law that rescinds it. The words do not say how much of the sum would be taken back, or by when."
+responsible:
+  actor_id: us-congress
+  note:
+    en: "The words commit House Democrats in the 120th Congress, which meets on 3 January 2027, with the House majority the elections of 3 November 2026 gave them. A law needs both chambers and the President's signature, or two-thirds of each chamber to override a veto."
+origin: llm_intake
+sources:
+  - title: "Speaker-designate Jeffries on Meidas Touch, 25 November 2026 (transcript, Office of the Democratic Leader)"
+    url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
+  - title: "Public Law 119-21, section 90003 (Detention capacity) and section 100052 (Appropriation for U.S. Immigration and Customs Enforcement)"
+    url: https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm
+versions:
+  - version: 1
+    text: "At the same period of time, we have to claw back the funding that, in our view, was misappropriated to an ICE slush fund, for instance, the $75 billion ICE slush fund in the One Big Ugly Bill as part of the extreme policies that Donald Trump and the Republicans were jamming down the throats of the American people."
+    recorded_on: "2026-11-29"
+    source_url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
+    quote_checked_on: null
+    source_text:
+      file: jeffries-2026-11-25-meidas-touch.txt
+      span: [4829, 5144]
+    parameters:
+      who:
+        en: "The money Public Law 119-21 appropriated to U.S. Immigration and Customs Enforcement, which he puts at $75 billion: taken back"
+      when:
+        en: "Not said in these words. The interviewer's list was of bills for the first 100 days to the first year of the 120th Congress, which meets on 3 January 2027"
+      deadline: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: "Asked on Meidas Touch about money for U.S. Immigration and Customs Enforcement, Jeffries says House Democrats have to take back the money the 2025 law gave it, which he puts at $75 billion"
+reviews: []
