@@ -1,0 +1,44 @@
+format: openpromises/1
+id: jeffries-dream-and-promise-act-2026
+headline:
+  en: "Move the Dream and Promise Act"
+actor_id: hakeem-jeffries
+made_on: "2026-11-25"
+venue: interview
+venue_label:
+  en: "Meidas Touch (transcript published by the House Democratic Leader's office)"
+area: deportation
+status: promised
+status_note:
+  en: "H.R. 1589, the American Dream and Promise Act of 2025, was introduced in the House on 26 February 2025 and referred to the Committee on the Judiciary and the Committee on Education and Workforce; its bill status shows no later step (as updated on 3 November 2026). In the same answer Jeffries says House Democrats will first try to move the bill in the present Congress, where they are \"one Republican short\"; the words commit to the first 100 days of the next Congress if that does not succeed."
+responsible:
+  actor_id: us-congress
+  note:
+    en: "The words commit House Democrats in the 120th Congress, which meets on 3 January 2027, with the House majority the elections of 3 November 2026 gave them. A law needs both chambers and the President's signature, or two-thirds of each chamber to override a veto."
+origin: llm_intake
+sources:
+  - title: "Speaker-designate Jeffries on Meidas Touch, 25 November 2026 (transcript, Office of the Democratic Leader)"
+    url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
+  - title: "Bill status of H.R. 1589, American Dream and Promise Act of 2025, 119th Congress"
+    url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1589.xml
+versions:
+  - version: 1
+    text: "If we're unsuccessful because we can't find an additional Republican to actually do the right thing and protect DACA recipients and TPS recipients who are in this country, living lawfully, contributing to their communities, we certainly are committed to moving the Dream and Promise Act in the first 100 days."
+    recorded_on: "2026-11-29"
+    source_url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
+    quote_checked_on: null
+    source_text:
+      file: jeffries-2026-11-25-meidas-touch.txt
+      span: [3076, 3385]
+    parameters:
+      who:
+        en: "People with Deferred Action for Childhood Arrivals (DACA) or Temporary Protected Status (TPS), whom the Dream and Promise Act covers"
+      when:
+        en: "In the first 100 days of the 120th Congress, which meets on 3 January 2027, if the bill does not move in the weeks left of the 119th Congress"
+      deadline: null
+events:
+  - date: "2026-11-25"
+    type: promised
+    text:
+      en: "On Meidas Touch, Jeffries says House Democrats are committed to moving the Dream and Promise Act in the first 100 days of the new Congress if it does not move before then"
+reviews: []
