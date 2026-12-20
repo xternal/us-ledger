@@ -24,7 +24,7 @@ versions:
     text: "We will return to the Moon by 2028, lay the foundation for a permanent American lunar presence, and hasten the day when an American becomes the first human to set foot on the red dunes of Mars."
     recorded_on: "2026-11-08"
     source_url: https://www.whitehouse.gov/presidential-actions/2026/11/the-american-declaration-of-freedom-in-space/
-    quote_checked_on: null
+    quote_checked_on: "2026-12-20"
     source_text:
       file: whitehouse-2026-11-03-freedom-in-space.txt
       span: [831, 1024]
@@ -39,4 +39,12 @@ events:
     type: promised
     text:
       en: "In a proclamation on space, the President says the United States will return to the Moon by 2028"
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-20"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

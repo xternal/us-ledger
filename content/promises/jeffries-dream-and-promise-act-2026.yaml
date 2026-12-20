@@ -26,7 +26,7 @@ versions:
     text: "If we're unsuccessful because we can't find an additional Republican to actually do the right thing and protect DACA recipients and TPS recipients who are in this country, living lawfully, contributing to their communities, we certainly are committed to moving the Dream and Promise Act in the first 100 days."
     recorded_on: "2026-11-29"
     source_url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
-    quote_checked_on: null
+    quote_checked_on: "2026-12-20"
     source_text:
       file: jeffries-2026-11-25-meidas-touch.txt
       span: [3076, 3385]
@@ -41,4 +41,12 @@ events:
     type: promised
     text:
       en: "On Meidas Touch, Jeffries says House Democrats are committed to moving the Dream and Promise Act in the first 100 days of the new Congress if it does not move before then"
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-20"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026
