@@ -26,7 +26,7 @@ versions:
     text: "At the same period of time, we have to claw back the funding that, in our view, was misappropriated to an ICE slush fund, for instance, the $75 billion ICE slush fund in the One Big Ugly Bill as part of the extreme policies that Donald Trump and the Republicans were jamming down the throats of the American people."
     recorded_on: "2026-11-29"
     source_url: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-meidas-touch-weve-promised-deliver-affordability
-    quote_checked_on: null
+    quote_checked_on: "2026-12-20"
     source_text:
       file: jeffries-2026-11-25-meidas-touch.txt
       span: [4829, 5144]
@@ -41,4 +41,12 @@ events:
     type: promised
     text:
       en: "Asked on Meidas Touch about money for U.S. Immigration and Customs Enforcement, Jeffries says House Democrats have to take back the money the 2025 law gave it, which he puts at $75 billion"
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-20"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

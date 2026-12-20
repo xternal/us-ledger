@@ -26,7 +26,7 @@ versions:
     text: "We're not going to provide a dime to the administration's violent mass deportation machine."
     recorded_on: "2026-11-15"
     source_url: https://democraticleader.house.gov/media/press-releases/leader-jeffries-pbs-we-will-visit-accountability-wrongdoers
-    quote_checked_on: null
+    quote_checked_on: "2026-12-20"
     source_text:
       file: jeffries-2026-11-10-pbs.txt
       span: [787, 878]
@@ -41,4 +41,12 @@ events:
     type: promised
     text:
       en: "Asked on PBS News Hour what can be done on immigration with the White House, Jeffries says House Democrats will not provide money for the Administration's deportation operations"
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-20"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026

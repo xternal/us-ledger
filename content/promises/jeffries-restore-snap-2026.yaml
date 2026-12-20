@@ -28,7 +28,7 @@ versions:
     text: "During the first 100 days, House Democrats must act to reverse the Medicaid cuts, restore SNAP funding, extend the Affordable Care Act tax credits, eradicate the Trump tariffs and stop the reckless war of choice in Iran."
     recorded_on: "2026-11-08"
     source_url: https://democraticleader.house.gov/media/press-releases/dear-colleague-announcing-candidacy-speaker-house
-    quote_checked_on: null
+    quote_checked_on: "2026-12-20"
     source_text:
       file: jeffries-2026-11-04-dear-colleague.txt
       span: [567, 787]
@@ -43,4 +43,12 @@ events:
     type: promised
     text:
       en: "In a letter to House Democrats seeking their votes for Speaker, Jeffries says House Democrats must act in the first 100 days to restore SNAP funding"
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-20"
+    approves: true
+    note:
+      en: >-
+        Quote compared word for word with its source by Claude, on Pavel's instruction of 20 December
+        2026
