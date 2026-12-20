@@ -1,6 +1,6 @@
 {
   "note": "Written by scripts/ledger-fetch.ts from the Treasury's Fiscal Data API. Dollars, as published.",
-  "fetched_on": "2026-11-22",
+  "fetched_on": "2026-12-20",
   "sources": {
     "mts": {
       "title": "Monthly Treasury Statement, Table 9: Summary of Receipts by Source, and Outlays by Function of the U.S. Government",
@@ -15,11 +15,11 @@
       "api": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny"
     }
   },
-  "latest_statement": "2026-10-31",
+  "latest_statement": "2026-11-30",
   "debt_now": {
-    "date": "2026-11-19",
-    "total": 40709780700317.02,
-    "public": 32901459975089.26
+    "date": "2026-12-17",
+    "total": 40859375553777.73,
+    "public": 33079510784784.59
   },
   "years": [
     {
@@ -429,47 +429,47 @@
     },
     {
       "fy": 2027,
-      "through": "2026-10-31",
+      "through": "2026-11-30",
       "complete": false,
-      "statement": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-10-31&page[size]=200&sort=src_line_nbr",
+      "statement": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-11-30&page[size]=200&sort=src_line_nbr",
       "receipts": {
-        "Individual Income Taxes": 186376346288.16,
-        "Corporation Income Taxes": 18042284142.96,
-        "Employment and General Retirement": 128626348038.47,
-        "Unemployment Insurance": 2150345587.93,
-        "Other Retirement": 697439823.09,
-        "Excise Taxes": 5929495055.21,
-        "Estate and Gift Taxes": 3765792152.82,
-        "Customs Duties": 19217228460.18,
-        "Miscellaneous Receipts": 4134839053.95,
-        "Total": 368940118602.77
+        "Individual Income Taxes": 365974521975.26,
+        "Corporation Income Taxes": 16653598327.12,
+        "Employment and General Retirement": 268146857933.54,
+        "Unemployment Insurance": 6667510150.15,
+        "Other Retirement": 1364280417.53,
+        "Excise Taxes": 14515138847.29,
+        "Estate and Gift Taxes": 6105260961.55,
+        "Customs Duties": 39120452732.52,
+        "Miscellaneous Receipts": 7491964503.72,
+        "Total": 726039585848.68
       },
       "outlays": {
-        "National Defense": 128878982148.27,
-        "International Affairs": 4478544602.39,
-        "General Science, Space, and Technology": 3313779291.48,
-        "Energy": 1875689497.98,
-        "Natural Resources and Environment": 5451587841.93,
-        "Agriculture": 17597908130.98,
-        "Commerce and Housing Credit": 457491731.71,
-        "Transportation": 12984923519.61,
-        "Community and Regional Development": 3595707793.74,
-        "Education, Training, Employment, and Social Services": 13717884894.65,
-        "Health": 93528269732.7,
-        "Medicare": 170045487303.15,
-        "Income Security": 58482931628.59,
-        "Social Security": 142687221456.78,
-        "Veterans Benefits and Services": 54298485848.95,
-        "Administration of Justice": 8723223119.63,
-        "General Government": 5004583094.96,
-        "Net Interest": 103076056306.27,
-        "Undistributed Offsetting Receipts": -55195091463.41,
-        "Total": 773003666480.36
+        "National Defense": 205648949877.92,
+        "International Affairs": 7972998658.99,
+        "General Science, Space, and Technology": 6784157436.74,
+        "Energy": 4061635681.2,
+        "Natural Resources and Environment": 11316394251.69,
+        "Agriculture": 23066003359.68,
+        "Commerce and Housing Credit": 2965841261.9,
+        "Transportation": 24532671091.44,
+        "Community and Regional Development": 6989480916.04,
+        "Education, Training, Employment, and Social Services": 22725762180.86,
+        "Health": 173025287225,
+        "Medicare": 201140678554.74,
+        "Income Security": 96670390272.99,
+        "Social Security": 284809386162.61,
+        "Veterans Benefits and Services": 70944940987.71,
+        "Administration of Justice": 17158798614.54,
+        "General Government": 7081581820.09,
+        "Net Interest": 210198965803.14,
+        "Undistributed Offsetting Receipts": -64413091954.09,
+        "Total": 1312680832203.19
       },
       "debt": {
-        "date": "2026-10-30",
-        "total": 40524510013062.41,
-        "public": 32738422032176.85
+        "date": "2026-11-30",
+        "total": 40906043927527.08,
+        "public": 33083222601776.69
       }
     }
   ],
@@ -909,6 +909,10 @@
     {
       "month": "2026-10",
       "amount": 19217228460.18
+    },
+    {
+      "month": "2026-11",
+      "amount": 19903224272.34
     }
   ]
 }
