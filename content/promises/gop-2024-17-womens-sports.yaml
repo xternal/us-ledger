@@ -10,7 +10,7 @@ venue_label:
 area: sports
 status: delivering
 status_note:
-  en: "No official statistic counts transgender athletes in women's sports. On 30 June 2026 the Supreme Court held that Title IX allows schools to keep women's and girls' teams for biological females (West Virginia v. B.P.J.); the ruling allows such rules but does not require them. No federal law was enacted: the House passed H.R. 28 by 218 to 206 in January 2025, and a Senate motion to end debate on S. 9 failed, 51 to 45, in March 2025."
+  en: "No official statistic counts transgender athletes in women's sports. On 30 June 2026 the Supreme Court held that Title IX allows schools to keep women's and girls' teams for biological females (West Virginia v. B.P.J.); the ruling allows such rules but does not require them. No federal law was enacted: the House passed H.R. 28 by 218 to 206 in January 2025, and a Senate motion to end debate on S. 9 failed, 51 to 45, in March 2025. The Justice Department's suit against Maine's Department of Education ended in the district court on 2 December 2026 with judgment for Maine: the court held the claims barred by the Spending Clause and did not decide whether Title IX was violated."
 responsible:
   actor_id: us-administration
 origin: manual
@@ -23,6 +23,8 @@ sources:
     url: https://clerk.house.gov/Votes/2025012
   - title: "Congressional Record daily digest, 3 March 2025: Senate cloture vote on S. 9"
     url: https://www.govinfo.gov/content/pkg/CREC-2025-03-03/pdf/CREC-2025-03-03-dailydigest.pdf
+  - title: "United States v. Maine Department of Education, D. Me. No. 1:25-cv-00173: order granting judgment on the pleadings (2 December 2026)"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.med.67924/gov.uscourts.med.67924.118.0.pdf
 versions:
   - version: 1
     text: "KEEP MEN OUT OF WOMEN’S SPORTS"
