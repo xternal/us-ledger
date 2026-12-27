@@ -24,7 +24,7 @@ versions:
     text: "Within 90 days of the date of this order, the Secretary shall propose a rule to increase the size of the quality control sample in States with high payment error rates to identify which local offices, caseworkers, and eligibility procedures are responsible for a disproportionate number of errors."
     recorded_on: "2026-12-27"
     source_url: https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/
-    quote_checked_on: null
+    quote_checked_on: "2026-12-27"
     source_text:
       file: whitehouse-2026-12-23-snap-order.txt
       span: [535, 832]
@@ -39,4 +39,10 @@ events:
     type: promised
     text:
       en: "Executive Order 14445 tells the Secretary of Agriculture to propose, within 90 days, a rule for larger SNAP quality control samples in states with high payment error rates"
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-27"
+    approves: true
+    note:
+      en: "Quote compared word for word with its source by Claude, on Pavel's instruction of 27 December 2026"

@@ -24,7 +24,7 @@ versions:
     text: "The Administrator shall set dates, which must be no later than the end of my Presidential term, by which the Environmental Protection Agency expects to complete each review."
     recorded_on: "2026-12-27"
     source_url: https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/
-    quote_checked_on: null
+    quote_checked_on: "2026-12-27"
     source_text:
       file: whitehouse-2026-12-23-pesticide-memorandum.txt
       span: [1379, 1552]
@@ -39,4 +39,10 @@ events:
     type: promised
     text:
       en: "A presidential memorandum tells the Environmental Protection Agency to set dates, no later than the end of the President's term, for completing its reviews of glyphosate, atrazine, paraquat and chlorpyrifos"
-reviews: []
+reviews:
+  - by: Pavel Guzhikov
+    kind: editor
+    "on": "2026-12-27"
+    approves: true
+    note:
+      en: "Quote compared word for word with its source by Claude, on Pavel's instruction of 27 December 2026"
