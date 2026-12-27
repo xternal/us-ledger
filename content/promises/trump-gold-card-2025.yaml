@@ -10,7 +10,7 @@ venue_label:
 area: other
 status: delivering
 status_note:
-  en: "Applications opened on 10 December 2025, about nine months after the \"about 2 weeks\" the President gave, at the amounts Executive Order 14351 set: $1 million for an individual and $2 million for a company paying for an individual, against \"about $5 million\" in the first words. No official count of applications or of cards approved has been published by 20 October 2026."
+  en: "Applications opened on 10 December 2025, about nine months after the \"about 2 weeks\" the President gave, at the amounts Executive Order 14351 set: $1 million for an individual and $2 million for a company paying for an individual, against \"about $5 million\" in the first words. Through 19 August 2026, U.S. Citizenship and Immigration Services had received 88 gold card petitions and approved 3 after the gift was made; 38 more were conditionally approved (USCIS declaration filed in federal court, 1 September 2026)."
 responsible:
   actor_id: us-administration
 origin: manual
@@ -19,6 +19,8 @@ sources:
     url: https://www.federalregister.gov/documents/2025/09/24/2025-18602/the-gold-card
   - title: "Remarks during a roundtable with business leaders, 10 December 2025"
     url: https://www.govinfo.gov/content/pkg/DCPD-202501180/html/DCPD-202501180.htm
+  - title: "AAUP v. Department of Homeland Security, D.D.C. No. 1:26-cv-00300: declaration of Andrew Parker, USCIS (1 September 2026)"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289000/gov.uscourts.dcd.289000.43.2.pdf
 versions:
   - version: 1
     text: "We're going to be putting a price on that card of about $5 million, and that's going to give you green card privileges plus."
@@ -68,6 +70,11 @@ events:
     text:
       en: "The President announces that the gold card site is going live and applications are open"
     evidence_url: https://www.govinfo.gov/content/pkg/DCPD-202501180/html/DCPD-202501180.htm
+  - date: "2026-09-01"
+    type: delivering
+    text:
+      en: "A USCIS declaration filed in federal court counts 88 gold card petitions received through 19 August 2026: 3 approved after the gift was made, 38 conditionally approved, and 13 denied, withdrawn or closed"
+    evidence_url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289000/gov.uscourts.dcd.289000.43.2.pdf
 replies: []
 corrections: []
 reviews:
