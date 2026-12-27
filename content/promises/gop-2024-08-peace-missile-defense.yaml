@@ -10,7 +10,7 @@ venue_label:
 area: peace
 status: funded
 status_note:
-  en: "Missile shield: Public Law 119-21 provides $24.4 billion for air and missile defense, including space-based interceptors; no shield is in service. Middle East: the Gaza ceasefire agreed in October 2025 holds; the US and Iran fought from 28 February to 7 April 2026 (OMB), and the US struck Iran again from 1 September 2026 (presidential notice to Congress). Europe: there is no ceasefire or peace agreement between Russia and Ukraine; on 23 September 2026 the Secretary of State said a limited energy and grain ceasefire \"doesn't end the war\". \"Prevent World War Three\" has no measure."
+  en: "Missile shield: Public Law 119-21 provides $24.4 billion for air and missile defense, including space-based interceptors; no shield is in service. Middle East: the Gaza ceasefire agreed in October 2025 holds; the US and Iran fought from 28 February to 7 April 2026 (OMB), and the US struck Iran again from 1 September 2026 (presidential notice to Congress). Europe: there is no lasting ceasefire or peace agreement between Russia and Ukraine; on 23 December 2026 the President posted that a Christmas ceasefire was in effect and would continue through 26 December; on 23 September 2026 the Secretary of State said a limited energy and grain ceasefire \"doesn't end the war\". \"Prevent World War Three\" has no measure."
 responsible:
   actor_id: us-administration
 origin: manual
@@ -25,6 +25,8 @@ sources:
     url: https://www.govinfo.gov/content/pkg/CDOC-119hdoc193/html/CDOC-119hdoc193.htm
   - title: "Secretary of State Marco Rubio: remarks to the press (23 September 2026)"
     url: https://www.state.gov/releases/office-of-the-spokesman/2026/09/secretary-of-state-marco-rubio-remarks-to-press-16
+  - title: "Truth Social posts of 23 December 2026 (American Presidency Project)"
+    url: https://www.presidency.ucsb.edu/documents/truth-social-posts-december-23-2026
 versions:
   - version: 1
     text: "PREVENT WORLD WAR THREE, RESTORE PEACE IN EUROPE AND IN THE MIDDLE EAST, AND BUILD A GREAT IRON DOME MISSILE DEFENSE SHIELD OVER OUR ENTIRE COUNTRY -- ALL MADE IN AMERICA"

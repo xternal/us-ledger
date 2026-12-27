@@ -10,7 +10,7 @@ venue_label:
 area: other
 status: promised
 status_note:
-  en: "Public Law 119-21 (4 July 2025) changes the Supplemental Nutrition Assistance Program (SNAP) in subtitle A of title I: among other things, section 10102 changes the work requirements for able-bodied adults, section 10105 requires states to pay a share of benefits, and section 10106 changes how administrative costs are shared. The words do not say which of the changes would be reversed. On 7 November 2026, on MS NOW, Jeffries said: \"We're going to work hard to reverse the Medicaid cuts, reverse the SNAP cuts.\""
+  en: "Public Law 119-21 (4 July 2025) changes the Supplemental Nutrition Assistance Program (SNAP) in subtitle A of title I: among other things, section 10102 changes the work requirements for able-bodied adults, section 10105 requires states to pay a share of benefits, and section 10106 changes how administrative costs are shared. The Farm, Food, and National Security Act of 2026 (H.R. 11270), enacted on 23 December 2026, delays the states' share of benefit costs from fiscal year 2028 to 2030 (section 4102). The words do not say which of the changes would be reversed. On 7 November 2026, on MS NOW, Jeffries said: \"We're going to work hard to reverse the Medicaid cuts, reverse the SNAP cuts.\""
 responsible:
   actor_id: us-congress
   note:
@@ -23,6 +23,8 @@ sources:
     url: https://democraticleader.house.gov/media/press-releases/leader-jeffries-ms-now-it-was-incredible-victory-american-people-and-decisive
   - title: "Public Law 119-21, subtitle A of title I (Nutrition), sections 10101 to 10108"
     url: https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm
+  - title: "H.R. 11270, Farm, Food, and National Security Act of 2026 (enrolled bill), section 4102"
+    url: https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm
 versions:
   - version: 1
     text: "During the first 100 days, House Democrats must act to reverse the Medicaid cuts, restore SNAP funding, extend the Affordable Care Act tax credits, eradicate the Trump tariffs and stop the reckless war of choice in Iran."
