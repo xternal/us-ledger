@@ -1,0 +1,42 @@
+format: openpromises/1
+id: trump-pesticide-reviews-2026
+headline:
+  en: "Set end dates for four pesticide reviews"
+actor_id: donald-trump
+made_on: "2026-12-23"
+venue: statement
+venue_label:
+  en: "Presidential memorandum, Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research"
+area: other
+status: promised
+status_note:
+  en: "The memorandum names four pesticides: glyphosate, atrazine, paraquat and chlorpyrifos. It has the Environmental Protection Agency set the dates by which it expects to complete each review, none later than the end of the President's term. The farm law signed the same day moves the deadline in section 711 of the Pesticide Registration Improvement Act of 2022 from 2026 to 2031 (H.R. 11270, section 10204). The words do not say what the reviews should decide."
+responsible:
+  actor_id: us-administration
+origin: llm_intake
+sources:
+  - title: "Presidential memorandum, section 4 (the White House, 23 December 2026)"
+    url: https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/
+  - title: "H.R. 11270, Farm, Food, and National Security Act of 2026, as enrolled: section 10204"
+    url: https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm
+versions:
+  - version: 1
+    text: "The Administrator shall set dates, which must be no later than the end of my Presidential term, by which the Environmental Protection Agency expects to complete each review."
+    recorded_on: "2026-12-27"
+    source_url: https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/
+    quote_checked_on: null
+    source_text:
+      file: whitehouse-2026-12-23-pesticide-memorandum.txt
+      span: [1379, 1552]
+    parameters:
+      who:
+        en: "Farmers who use glyphosate, atrazine, paraquat or chlorpyrifos, and people exposed to them"
+      when:
+        en: "\"No later than the end of my Presidential term\": 20 January 2029"
+      deadline: "2029-01-20"
+events:
+  - date: "2026-12-23"
+    type: promised
+    text:
+      en: "A presidential memorandum tells the Environmental Protection Agency to set dates, no later than the end of the President's term, for completing its reviews of glyphosate, atrazine, paraquat and chlorpyrifos"
+reviews: []

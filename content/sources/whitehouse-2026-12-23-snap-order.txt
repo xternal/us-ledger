@@ -1,0 +1,12 @@
+Executive Order 14445 of 23 December 2026, Protecting the Integrity of the Supplemental Nutrition Assistance Program, as published by the White House.
+Copied on 27 December 2026 from https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/; only the passages this site quotes, each a whole paragraph as published (sections 3(a) and 5(b)).
+
+Sec. 3. Expanding Quality Control Sampling and Enforcing Remedial Measures for States with High Payment Error Rates. (a) Within 90 days of the date of this order, the Secretary shall propose a rule to increase the size of the quality control sample in States with high payment error rates to identify which local offices, caseworkers, and eligibility procedures are responsible for a disproportionate number of errors. Because States with higher payment error rates require larger sample sizes to pinpoint the causes of improper payments, the Secretary shall propose at least seven graduated tiers of annual quality control sampling requirements based on each State’s payment error rate from the prior fiscal year, such that:
+
+(i) all States shall be required to review at least 1 percent of participating households;
+
+(ii) States with the highest payment error rates shall be required to review at least 10 percent of all participating households; and
+
+(iii) States in the intermediate tiers shall be required to review progressively greater percentages of their participating households as their payment error rates increase.
+
+(b) Within 180 days of the date of this order, the Secretary, in consultation with the Secretary of Homeland Security, shall propose a rule to require State agencies, as a condition of obtaining approval of a State plan of operation, to use the SAVE system to verify the immigration status of individuals and households applying for benefits.

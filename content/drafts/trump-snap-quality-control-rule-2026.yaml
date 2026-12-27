@@ -1,0 +1,42 @@
+format: openpromises/1
+id: trump-snap-quality-control-rule-2026
+headline:
+  en: "Propose larger SNAP payment checks within 90 days"
+actor_id: donald-trump
+made_on: "2026-12-23"
+venue: executive_order
+venue_label:
+  en: "Executive Order 14445, Protecting the Integrity of the Supplemental Nutrition Assistance Program"
+area: other
+status: promised
+status_note:
+  en: "The order asks for a proposed rule, the first step before a final one. It is to have states review at least 1% of the households that receive SNAP benefits, and the states with the highest payment error rates at least 10%. The present rule (7 CFR 275.11) sets a number of cases, not a share: a state with 60,000 or more households reviews at least 2,400 active cases a year, or 1,020 if it certifies that it will not challenge the result over the sample size. No such proposal was found in the Federal Register by 27 December 2026."
+responsible:
+  actor_id: us-administration
+origin: llm_intake
+sources:
+  - title: "Executive Order 14445, section 3 (the White House, 23 December 2026)"
+    url: https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/
+  - title: "7 CFR 275.11: sampling for SNAP quality control reviews (Code of Federal Regulations, 2026)"
+    url: https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol4/xml/CFR-2026-title7-vol4-sec275-11.xml
+versions:
+  - version: 1
+    text: "Within 90 days of the date of this order, the Secretary shall propose a rule to increase the size of the quality control sample in States with high payment error rates to identify which local offices, caseworkers, and eligibility procedures are responsible for a disproportionate number of errors."
+    recorded_on: "2026-12-27"
+    source_url: https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/
+    quote_checked_on: null
+    source_text:
+      file: whitehouse-2026-12-23-snap-order.txt
+      span: [535, 832]
+    parameters:
+      who:
+        en: "State agencies that run SNAP, above all those with high payment error rates, and the households whose cases are reviewed"
+      when:
+        en: "Within 90 days of the order of 23 December 2026: by 23 March 2027"
+      deadline: "2027-03-23"
+events:
+  - date: "2026-12-23"
+    type: promised
+    text:
+      en: "Executive Order 14445 tells the Secretary of Agriculture to propose, within 90 days, a rule for larger SNAP quality control samples in states with high payment error rates"
+reviews: []

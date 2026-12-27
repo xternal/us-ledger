@@ -1,0 +1,42 @@
+format: openpromises/1
+id: trump-snap-save-verification-2026
+headline:
+  en: "Propose SAVE checks for SNAP within 180 days"
+actor_id: donald-trump
+made_on: "2026-12-23"
+venue: executive_order
+venue_label:
+  en: "Executive Order 14445, Protecting the Integrity of the Supplemental Nutrition Assistance Program"
+area: other
+status: promised
+status_note:
+  en: "The order asks for a proposed rule, the first step before a final one. SAVE, the Systematic Alien Verification for Entitlements system, is run by U.S. Citizenship and Immigration Services. The law already requires state agencies to use an immigration status verification system set up under section 1137 of the Social Security Act (7 U.S.C. 2020(p)); the order would make use of SAVE a condition of approving a state's plan. No such proposal was found in the Federal Register by 27 December 2026."
+responsible:
+  actor_id: us-administration
+origin: llm_intake
+sources:
+  - title: "Executive Order 14445, section 5 (the White House, 23 December 2026)"
+    url: https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/
+  - title: "7 U.S.C. 2020(p): state verification (United States Code, 2024 edition)"
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title7/html/USCODE-2024-title7-chap51-sec2020.htm
+versions:
+  - version: 1
+    text: "Within 180 days of the date of this order, the Secretary, in consultation with the Secretary of Homeland Security, shall propose a rule to require State agencies, as a condition of obtaining approval of a State plan of operation, to use the SAVE system to verify the immigration status of individuals and households applying for benefits."
+    recorded_on: "2026-12-27"
+    source_url: https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/
+    quote_checked_on: null
+    source_text:
+      file: whitehouse-2026-12-23-snap-order.txt
+      span: [1547, 1885]
+    parameters:
+      who:
+        en: "State agencies that run SNAP, and the people who apply for benefits"
+      when:
+        en: "Within 180 days of the order of 23 December 2026: by 21 June 2027"
+      deadline: "2027-06-21"
+events:
+  - date: "2026-12-23"
+    type: promised
+    text:
+      en: "Executive Order 14445 tells the Secretary of Agriculture to propose, within 180 days, a rule requiring states to use the SAVE system to verify the immigration status of people applying for SNAP"
+reviews: []
